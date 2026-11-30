@@ -1,1 +1,5 @@
- print("a + b")
+x=10
+if x>0: 
+  print ("positive")
+else:
+ print ("negitive number") 
